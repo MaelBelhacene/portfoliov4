@@ -50,7 +50,7 @@ export default function HeaderNav({
   return (
     <header className="sticky top-0 z-50 border-b border-rule bg-surface">
       <div className="container-grid h-16 items-center">
-        <div className="col-span-6 flex items-center gap-3 lg:col-span-3">
+        <div className="col-span-6 flex items-center gap-3 xl:col-span-3">
           <span aria-hidden="true" className="size-3 bg-accent" />
           <a href={homeHref} onClick={close} className="font-display text-small font-semibold text-ink">
             {name}
@@ -59,7 +59,7 @@ export default function HeaderNav({
 
         <nav
           aria-label={labels.mainNav}
-          className="col-span-6 hidden justify-end lg:col-span-9 lg:flex"
+          className="col-span-6 hidden justify-end xl:col-span-9 xl:flex"
         >
           <ul className="flex items-center gap-7">
             {links.map((link) => (
@@ -78,7 +78,7 @@ export default function HeaderNav({
           </ul>
         </nav>
 
-        <div className="col-span-6 flex items-center justify-end gap-4 lg:hidden">
+        <div className="col-span-6 flex items-center justify-end gap-4 xl:hidden">
           {switchLink}
           <button
             type="button"
@@ -97,7 +97,7 @@ export default function HeaderNav({
         id={panelId}
         hidden={!open}
         aria-label={labels.mainNav}
-        className="border-t border-rule bg-surface lg:hidden"
+        className="border-t border-rule bg-surface xl:hidden"
       >
         <ul className="container-grid py-4">
           {links.map((link) => (
